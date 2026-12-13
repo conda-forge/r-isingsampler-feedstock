@@ -3,7 +3,7 @@
 
 package:
   name: r-isingsampler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 853f82611fcf046633976510ef7e8e62223f3fa38b5aa9453b17712fa5982ed9
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
